@@ -10,7 +10,7 @@ const inside=document.getElementById('inside');
 const flash=document.getElementById('flash');
 let transitioning=false;
 function enter(){if(transitioning)return;transitioning=true;startAudioFromGesture();playPortalSound();speakFrench("Bienvenue chez Isekaï XR.");document.body.classList.add('entering');flash.classList.add('active');setTimeout(()=>{landing.style.display='none';inside.classList.add('show');inside.setAttribute('aria-hidden','false');window.scrollTo(0,0);document.body.classList.remove('entering');transitioning=false;if(audioEnabled && musicTrack)musicTrack.play().catch(()=>{});},850);}
-function back(){playTone(180,.22,'sine',.045,90);if(musicTrack)musicTrack.pause();inside.classList.remove('show');inside.setAttribute('aria-hidden','true');landing.style.display='flex';window.scrollTo(0,0);}
+function back(){playTone(180,.22,'sine',.045,90);closeExpertiseCase();if(musicTrack)musicTrack.pause();inside.classList.remove('show');inside.setAttribute('aria-hidden','true');landing.style.display='flex';window.scrollTo(0,0);}
 document.getElementById('enterButton').addEventListener('click',enter);
 document.getElementById('enterCta').addEventListener('click',enter);
 document.getElementById('backButton').addEventListener('click',back);
@@ -179,9 +179,17 @@ const reduceMotion=()=>!!(window.matchMedia && matchMedia('(prefers-reduced-moti
 const expertiseParts=[...document.querySelectorAll('#panel-expertises .expertise-heading, #panel-expertises .world-grid, #panel-expertises .expertise-foot')];
 const expertiseCases=[...document.querySelectorAll('#panel-expertises .xp-case')];
 let lastCaseLink=null;
+function stopCaseMedia(scope){
+  scope.querySelectorAll('iframe').forEach(frame=>{if(frame.dataset.src)frame.src='about:blank';});
+  scope.querySelectorAll('video').forEach(video=>{video.pause();});
+}
+function restoreCaseMedia(scope){
+  scope.querySelectorAll('iframe').forEach(frame=>{if(frame.dataset.src && frame.getAttribute('src')==='about:blank')frame.src=frame.dataset.src;});
+}
+expertiseCases.forEach(scope=>scope.querySelectorAll('iframe').forEach(frame=>{frame.dataset.src=frame.getAttribute('src')||frame.src;}));
 function closeExpertiseCase(){
   if(!expertiseCases.some(c=>!c.hidden))return;
-  expertiseCases.forEach(c=>{c.hidden=true;});
+  expertiseCases.forEach(c=>{if(!c.hidden)stopCaseMedia(c);c.hidden=true;});
   expertiseParts.forEach(el=>{el.hidden=false;});
   if(lastCaseLink){
     const link=lastCaseLink;lastCaseLink=null;
@@ -192,8 +200,9 @@ function closeExpertiseCase(){
 function openExpertiseCase(id,link){
   const target=document.getElementById(id);if(!target)return;
   lastCaseLink=link||null;
-  expertiseCases.forEach(c=>{c.hidden=c!==target;});
+  expertiseCases.forEach(c=>{if(c!==target && !c.hidden)stopCaseMedia(c);c.hidden=c!==target;});
   expertiseParts.forEach(el=>{el.hidden=true;});
+  restoreCaseMedia(target);
   const back=target.querySelector('[data-xp-back]');
   if(back)back.focus({preventScroll:true});
   const rect=target.getBoundingClientRect();
