@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070914">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Isekaï XR — Designed by human, powered by AI. XR, intelligence artificielle, robotique et prototypage.">
+  <title>Isekaï XR — Enter a new reality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600&text=%E7%95%B0%E4%B8%96%E7%95%8C%E3%83%AA%E3%82%A2%E3%83%AA%E3%83%86%E3%82%A3&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <main class="landing" id="landing">
+    <div class="topline"><span class="status-dot"></span> INNOVATION · XR · AI · ROBOTICS</div>
+
+    <header class="brand">
+      <div class="brand-logo" role="img" aria-label="Isekai XReality — 異世界リアリティ">
+        <div class="logo-jp" lang="ja" aria-hidden="true">
+          <span>異世界</span>
+          <svg class="logo-x" viewBox="0 0 44 48" aria-hidden="true" focusable="false"><defs><linearGradient id="logoXGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#45f5c8"/><stop offset=".5" stop-color="#2cdbe6"/><stop offset="1" stop-color="#1aa9f5"/></linearGradient></defs><path d="M5 5C16 13 28 27 39 43C29 36 18 24 5 5Z" fill="url(#logoXGrad)"/><path d="M38 5C29 14 17 28 5 44C15 36 27 24 38 5Z" fill="url(#logoXGrad)"/></svg>
+          <span>リアリティ</span>
+        </div>
+        <div class="logo-en" aria-hidden="true">Isekai XReality</div>
+      </div>
+      <div class="brand-tag">DESIGNED BY HUMAN <i>·</i> POWERED BY AI</div>
+    </header>
+
+    <section class="portal-stage" aria-label="Portail dimensionnel interactif">
+      <div class="portal-label label-left">REALITY <span>01</span></div>
+      <div class="portal-label label-right">BEYOND <span>∞</span></div>
+      <button class="portal-button" id="enterButton" aria-label="Entrer dans l'univers Isekaï XR">
+        <span class="portal-halo"></span>
+        <span class="portal-ring ring-outer"></span>
+        <span class="portal-ring ring-mid"></span>
+        <span class="portal-ring ring-inner"></span>
+        <span class="portal-core">
+          <span class="core-grid"></span>
+          <span class="core-light"></span>
+          <span class="core-text">ENTER<br><small>THE UNKNOWN</small></span>
+        </span>
+        <span class="portal-orbit orbit-one"></span>
+        <span class="portal-orbit orbit-two"></span>
+      </button>
+      <div class="under-glow"></div>
+    </section>
+
+    <section class="invitation">
+      <p class="eyebrow">A NEW REALITY AWAITS</p>
+      <h1>Et si vos idées<br><em>changeaient de dimension&nbsp;?</em></h1>
+      <p class="intro">Nous imaginons et prototypons des expériences à la frontière<br class="desktop"> du réel et du virtuel.</p>
+      <button class="enter-cta" id="enterCta"><span>ENTRER DANS NOTRE UNIVERS</span><b>↗</b></button>
+    </section>
+
+    <footer class="footer">
+      <span>XR <i>×</i> ARTIFICIAL INTELLIGENCE <i>×</i> ROBOTICS</span>
+      <span class="scroll-hint">ENTER TO EXPLORE <b>↗</b></span>
+      <span>© ISEKAÏ XR</span>
+    </footer>
+
+    <p class="music-credit">Music: <em>Emotionalism (no drums)</em> by Alexander Nakarada (<a href="https://creatorchords.com" target="_blank" rel="noopener">https://creatorchords.com</a>) · Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">https://creativecommons.org/licenses/by/4.0/</a></p>
+    <p class="music-credit site-credit">Site réalisé via <a href="https://opencode.ai" target="_blank" rel="noopener">OpenCode</a> &amp; <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a></p>
+  </main>
+
+  <section class="inside" id="inside" aria-hidden="true">
+    <header class="game-header">
+      <div class="mini-brand">
+        <div class="mini-logo">
+          <span class="mini-jp" lang="ja">異世界<svg class="logo-x" viewBox="0 0 44 48" aria-hidden="true" focusable="false"><defs><linearGradient id="logoXGradMini" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#45f5c8"/><stop offset=".5" stop-color="#2cdbe6"/><stop offset="1" stop-color="#1aa9f5"/></linearGradient></defs><path d="M5 5C16 13 28 27 39 43C29 36 18 24 5 5Z" fill="url(#logoXGradMini)"/><path d="M38 5C29 14 17 28 5 44C15 36 27 24 38 5Z" fill="url(#logoXGradMini)"/></svg>リアリティ</span>
+          <span class="mini-en">Isekai XReality</span>
+        </div>
+        <small>Designed by Humans, Powered by AI</small>
+      </div>
+      <div class="system-state"><span></span> SYSTEM ONLINE <i>·</i> <a href="https://skylabfactory.com" target="_blank" rel="noopener">AT SKYLAB</a> <i>·</i> BRUSSELS / BE</div>
+      <div class="header-actions"><button class="audio-toggle" id="audioToggle" type="button" aria-pressed="false" aria-label="Activer le son"><span></span> SON OFF</button><button class="back-button" id="backButton">↶ PORTAIL</button></div>
+    </header>
+    <div class="swipe-hud" aria-label="Navigation par balayage"><button id="prevPanel" type="button" aria-label="Rubrique précédente">← PRÉCÉDENT</button><div class="swipe-dots" id="swipeDots" aria-hidden="true"></div><span>GLISSER POUR NAVIGUER</span><button id="nextPanel" type="button" aria-label="Rubrique suivante">SUIVANT →</button></div>
+    <div class="game-layout">
+      <nav class="game-menu" aria-label="Navigation principale">
+        <p class="menu-kicker">MAIN MENU <span>01—04</span></p>
+        <button class="menu-item selected" data-panel="expertises"><span class="menu-number">01</span><span class="menu-label">EXPERTISES</span><span class="menu-arrow">↗</span></button>
+        <button class="menu-item" data-panel="prototypage"><span class="menu-number">02</span><span class="menu-label">PROTOTYPAGE</span><span class="menu-arrow">↗</span></button>
+        <button class="menu-item" data-panel="studio"><span class="menu-number">03</span><span class="menu-label">LE STUDIO</span><span class="menu-arrow">↗</span></button>
+        <button class="menu-item" data-panel="contact"><span class="menu-number">04</span><span class="menu-label">CONTACTEZ-NOUS</span><span class="menu-arrow">↗</span></button>
+        <div class="menu-footer"><span class="tiny-orbit">✳</span> SELECT YOUR DESTINATION</div>
+      </nav>
+      <main class="game-content">
+        <div class="content-corner">ISEKAI XR <span>／</span> <b id="panelIndex">01</b></div>
+        <div class="panel active expertise-panel" id="panel-expertises">
+          <div class="expertise-heading">
+            <div><p class="eyebrow">01 / EXPERTISES &amp; RÉALISATIONS</p><h2>Trois domaines.<br><em>Des preuves sur le terrain.</em></h2></div>
+            <p class="expertise-intro">Nous associons les technologies pour répondre à des besoins concrets. Chaque expertise est adossée à une réalisation du studio, du problème posé à la solution apportée.</p>
+          </div>
+          <div class="world-grid">
+            <article class="world-card world-xr">
+              <div class="world-art art-xr" aria-hidden="true"><span class="xr-ring ring-one"></span><span class="xr-ring ring-two"></span><span class="xr-core">XR</span><i class="art-star">✳</i></div>
+              <div class="world-copy"><span class="world-index">WORLD 01 / IMMERSION</span><h3>Réalité étendue</h3><p>Concevoir des expériences qui enrichissent le réel ou ouvrent la porte à de nouveaux environnements virtuels.</p><div class="world-tags"><span>VR</span><span>AR</span><span>MR</span><span>360°</span></div>
+                <a class="world-proof" href="projets.html#xr-360" data-case="xp-case-xr-360">
+                  <span class="proof-kicker"><i></i>RÉALISATION · CASE 01</span>
+                  <strong>Environnements immersifs</strong>
+                  <span class="proof-line"><b>DÉFI</b> Faire vivre une scène réelle à distance → <b>RÉPONSE</b> lecteur 360° avec repères et points d'intérêt.</span>
+                  <span class="proof-meta"><em>PROTOTYPE</em><u>VOIR LE PROJET ↗</u></span>
+                </a>
+              </div>
+            </article>
+            <article class="world-card world-ai">
+              <div class="world-art art-ai" aria-hidden="true"><div class="ai-orbit"></div><div class="ai-node node-a"></div><div class="ai-node node-b"></div><div class="ai-node node-c"></div><span class="ai-core">AI</span></div>
+              <div class="world-copy"><span class="world-index">WORLD 02 / INTELLIGENCE</span><h3>Intelligence artificielle</h3><p>Développer des interactions contextualisées, des assistants et des comportements capables de s'adapter aux usages.</p><div class="world-tags"><span>IA LOCALE</span><span>AGENTS</span><span>INTERACTION</span></div>
+                <a class="world-proof" href="projets.html#agents-ia" data-case="xp-case-agents-ia">
+                  <span class="proof-kicker"><i></i>RÉALISATION · CASE 02</span>
+                  <strong>Agents IA interactifs</strong>
+                  <span class="proof-line"><b>DÉFI</b> Des assistants qui répondent hors contexte → <b>RÉPONSE</b> agents contextualisés : base ciblée, garde-fous et orchestration.</span>
+                  <span class="proof-meta"><em>POC / EXPLORATION</em><u>VOIR LE PROJET ↗</u></span>
+                </a>
+              </div>
+            </article>
+            <article class="world-card world-robot">
+              <div class="world-art art-robot" aria-hidden="true"><div class="robot-head"><i></i><i></i><b></b></div><div class="robot-neck"></div><div class="robot-base"></div><span class="robot-scan"></span></div>
+              <div class="world-copy"><span class="world-index">WORLD 03 / INTERACTION</span><h3>Robotique</h3><p>Explorer le dialogue entre systèmes physiques et numériques, du contrôle à l'assistance intelligente.</p><div class="world-tags"><span>ROBOTIQUE</span><span>CONTRÔLE</span><span>IA EMBARQUÉE</span></div>
+                <a class="world-proof" href="projets.html#robotique" data-case="xp-case-robotique">
+                  <span class="proof-kicker"><i></i>RÉALISATION · CASE 03</span>
+                  <strong>Robotique connectée</strong>
+                  <span class="proof-line"><b>DÉFI</b> Relier logiciel et matériel sans tout réécrire → <b>RÉPONSE</b> passerelle de contrôle, capteurs et scénarios testés en réel.</span>
+                  <span class="proof-meta"><em>LAB / EXPLORATION</em><u>VOIR LE PROJET ↗</u></span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="xp-case" id="xp-case-xr-360" hidden>
+            <button class="xp-back" type="button" data-xp-back>← RETOUR AUX EXPERTISES</button>
+            <article class="case-card">
+              <figure class="case-media">
+                <video autoplay muted loop playsinline preload="metadata" poster="assets/projects/jumeau-numerique-poster.jpg" aria-label="Animation — jumeau numérique filaire d'une machine industrielle">
+                  <source src="assets/projects/jumeau-numerique.mp4" type="video/mp4">
+                  <img src="assets/projects/jumeau-numerique-poster.jpg" alt="Jumeau numérique filaire d'une machine industrielle">
+                </video>
+                <span class="case-index">CASE 01</span>
+              </figure>
+              <div class="case-body">
+                <div class="case-head"><span class="case-tags">XR · VIDÉO 360°</span><span class="case-status">PROTOTYPE</span></div>
+                <h2>Environnements immersifs</h2>
+                <p class="case-lead">Explorer des expériences VR à partir de scènes filmées à 360°, avec une attention portée à la présence, au parcours et aux interactions.</p>
+                <div class="case-blocks">
+                  <div class="case-block problem"><span>PROBLÈME</span><p>Comment faire vivre une scène réelle à distance avec assez de présence pour qu'elle se retienne — sans studio ni déplacement ?</p></div>
+                  <div class="case-block solution"><span>SOLUTION APPORTÉE</span><p>Un lecteur 360° immersif : vidéo équirectangulaire, repères d'orientation et points d'intérêt pour guider le regard et l'attention.</p></div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="xp-case" id="xp-case-agents-ia" hidden>
+            <button class="xp-back" type="button" data-xp-back>← RETOUR AUX EXPERTISES</button>
+            <article class="case-card">
+              <figure class="case-media">
+                <video autoplay muted loop playsinline preload="metadata" poster="assets/projects/agents-ia-poster.jpg" aria-label="Animation — personne équipée d'un casque VR manipulant un flux de données lumineux">
+                  <source src="assets/projects/agents-ia.mp4" type="video/mp4">
+                  <img src="assets/projects/agents-ia-poster.jpg" alt="Personne équipée d'un casque VR manipulant un flux de données lumineux">
+                </video>
+                <span class="case-index">CASE 02</span>
+              </figure>
+              <div class="case-body">
+                <div class="case-head"><span class="case-tags">IA · AGENTS</span><span class="case-status">POC / EXPLORATION</span></div>
+                <h2>Agents IA interactifs</h2>
+                <p class="case-lead">Concevoir des personnages et assistants capables de comprendre une intention, de dialoguer et de réagir au contexte d'une expérience.</p>
+                <div class="case-blocks">
+                  <div class="case-block problem"><span>PROBLÈME</span><p>Les assistants classiques répondent hors contexte : comment tenir un échange cohérent et utile à l'intérieur d'une expérience ?</p></div>
+                  <div class="case-block solution"><span>SOLUTION APPORTÉE</span><p>Des agents IA interactifs : base de connaissances ciblée, garde-fous de dialogue et orchestration pour adapter les réponses au fil de la conversation.</p></div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="xp-case" id="xp-case-robotique" hidden>
+            <button class="xp-back" type="button" data-xp-back>← RETOUR AUX EXPERTISES</button>
+            <article class="case-card">
+              <figure class="case-media">
+                <iframe src="https://www.youtube.com/embed/W1x-1V8Icac" title="Robotique connectée — 15DOF Robot Dog DOGZILLA Lite (Yahboom Technology)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <span class="case-index">CASE 03</span>
+              </figure>
+              <div class="case-body">
+                <div class="case-head"><span class="case-tags">ROBOTIQUE · EMBARQUÉ</span><span class="case-status">LAB / EXPLORATION</span></div>
+                <h2>Robotique connectée</h2>
+                <p class="case-lead">Explorer le contrôle de systèmes physiques, les échanges entre logiciel et matériel et les possibilités de l'intelligence embarquée.</p>
+                <p class="xp-yt-note" hidden>⚠ Ouvert en fichier local : YouTube affichera « Error 153 ». Passe par <code>apercu-local.cmd</code> ou GitHub Pages pour lire la vidéo.</p>
+                <div class="case-blocks">
+                  <div class="case-block problem"><span>PROBLÈME</span><p>Matériel et logiciel parlent rarement le même langage : comment relier une interface à un système physique sans tout réécrire ?</p></div>
+                  <div class="case-block solution"><span>SOLUTION APPORTÉE</span><p>Une chaîne de contrôle simple : passerelle logicielle vers le matériel, remontée des capteurs et scénarios d'interaction testés en conditions réelles.</p></div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="expertise-foot"><span>CHAQUE EXPERTISE S'APPUIE SUR UNE RÉALISATION.</span><div class="expertise-actions"><button class="discover-button" data-goto="2">DÉCOUVRIR NOTRE APPROCHE <b>↗</b></button></div></div>
+        </div>
+        <div class="panel prototyping-panel" id="panel-prototypage">
+          <div class="prototype-heading">
+            <div><p class="eyebrow">02 / WORKSHOP & PROTOTYPING</p><h2>De votre besoin<br><em>à une solution concrète.</em></h2></div>
+            <p class="prototype-intro">Nous avançons avec vous, étape par étape. L'objectif : donner forme à une réponse adaptée à votre contexte, puis la confronter aux usages réels.</p>
+          </div>
+          <div class="workflow-layout">
+            <div class="workflow-steps">
+              <article class="workflow-step"><span class="step-number">01</span><div><span class="step-kicker">ÉCOUTER & COMPRENDRE</span><h3>Votre problématique</h3><p>Nous échangeons sur vos objectifs, vos utilisateurs, votre environnement et les difficultés à résoudre.</p></div><span class="step-state">DISCOVERY</span></article>
+              <article class="workflow-step"><span class="step-number">02</span><div><span class="step-kicker">DÉFINIR LE CAP</span><h3>Cadrage stratégique</h3><p>Nous clarifions les objectifs, le périmètre, les contraintes et les pistes de faisabilité.</p></div><span class="step-state">STRATEGY</span></article>
+              <article class="workflow-step"><span class="step-number">03</span><div><span class="step-kicker">IMAGINER L’EXPÉRIENCE</span><h3>UX / DA / Storytelling</h3><p>Nous concevons les parcours, les interactions et l'univers visuel qui donnent du sens à la solution.</p></div><span class="step-state">DESIGN</span></article>
+              <article class="workflow-step"><span class="step-number">04</span><div><span class="step-kicker">DONNER FORME</span><h3>Développement du prototype</h3><p>Nous réalisons un démonstrateur ciblé pour rendre l'idée tangible et tester les interactions essentielles.</p></div><span class="step-state">BUILD</span></article>
+              <article class="workflow-step"><span class="step-number">05</span><div><span class="step-kicker">CONFRONTER AUX USAGES</span><h3>Validation & démonstration</h3><p>Nous présentons le prototype, recueillons les retours et identifions les ajustements ou suites possibles.</p></div><span class="step-state">REVIEW</span></article>
+            </div>
+            <aside class="workflow-aside"><div class="workshop-visual"><div class="workshop-grid"></div><div class="workshop-orbit orbit-outer"></div><div class="workshop-orbit orbit-inner"></div><div class="workshop-cube"><span>IDEA</span><b>→</b><strong>XR</strong></div><i class="workshop-spark spark-a">✳</i><i class="workshop-spark spark-b">+</i><span class="workshop-coordinate">PROTOTYPE LAB / 001</span></div><div class="aside-caption"><span>UNE APPROCHE ADAPTATIVE</span><p>La technologie vient servir l'usage. Nous choisissons les outils et le niveau de prototype en fonction du projet.</p></div><button class="discover-button" data-goto="4">PARLONS DE VOTRE PROJET <b>↗</b></button></aside>
+          </div>
+          <div class="prototype-foot"><span>COMPRENDRE <i>→</i> CONCEVOIR <i>→</i> PROTOTYPER <i>→</i> APPRENDRE</span><span>CHAQUE PROJET A SON PROPRE PARCOURS.</span></div>
+        </div>
+        <div class="panel studio-panel" id="panel-studio">
+          <div class="studio-hero">
+            <div class="studio-copy"><p class="eyebrow">03 / ABOUT THE STUDIO <span class="eyebrow-line"></span></p><h2>La technologie<br><em>au service des idées.</em></h2><p class="studio-lead">Isekaï XR est un studio indépendant basé à Bruxelles, spécialisé dans le prototypage de solutions XR, IA et robotiques pour les professionnels.</p><p class="studio-lead secondary">Nous partons des besoins du terrain pour imaginer, concevoir et rendre tangibles de nouvelles façons d'interagir avec le monde réel et numérique.</p></div>
+            <div class="studio-emblem" aria-label="Emblème Isekaï XR"><div class="emblem-orbit orbit-one"></div><div class="emblem-orbit orbit-two"></div><div class="emblem-core"><span>ISEKAÏ</span><b>XR</b></div><i>✳</i><small>HUMAN × TECHNOLOGY</small></div>
+          </div>
+          <div class="studio-manifesto"><span class="manifesto-index">OUR MANIFESTO / 001</span><p>Designed by human,<br><em>powered by AI.</em></p><span class="manifesto-note">La créativité définit la direction.<br>La technologie lui donne forme.</span></div>
+          <div class="studio-principles">
+            <article class="principle-card"><span>01 / CURIOSITÉ</span><div class="principle-symbol">⌕</div><h3>Explorer</h3><p>Rester attentifs aux usages, aux idées émergentes et aux possibilités offertes par les nouvelles technologies.</p></article>
+            <article class="principle-card"><span>02 / INNOVATION</span><div class="principle-symbol">✳</div><h3>Imaginer autrement</h3><p>Associer les disciplines et les outils pour concevoir des réponses adaptées à chaque problématique.</p></article>
+            <article class="principle-card"><span>03 / RELATION HUMAINE</span><div class="principle-symbol">⌁</div><h3>Construire ensemble</h3><p>Faire avancer les projets dans l'échange, l'écoute et la collaboration avec les personnes qui les utiliseront.</p></article>
+          </div>
+          <div class="studio-footer"><span>BASED IN BRUSSELS, BELGIUM <i>·</i> WORKING BEYOND BOUNDARIES</span><button class="discover-button" data-goto="4">FAISONS CONNAISSANCE <b>↗</b></button></div>
+        </div>
+        <div class="panel contact-panel" id="panel-contact">
+          <div class="contact-heading"><div><p class="eyebrow">04 / OPEN A CHANNEL <span class="eyebrow-line"></span></p><h2>Une idée à<br><em>faire émerger ?</em></h2><p class="contact-lead">Parlons de votre besoin, de vos contraintes et de ce que nous pourrions concevoir ensemble.</p></div><div class="contact-signal" aria-hidden="true"><div class="signal-ring signal-ring-one"></div><div class="signal-ring signal-ring-two"></div><div class="signal-core"><span>ISEKAÏ</span><b>XR</b></div><i class="signal-star">✳</i><small>CHANNEL / 004</small></div></div>
+          <div class="contact-console">
+            <div class="contact-console-head"><span><i></i> COMMUNICATION CHANNEL</span><b>READY TO CONNECT</b></div>
+            <div class="contact-console-body"><div class="contact-address"><span class="contact-label">PROFESSIONAL CONTACT</span><strong>contact.isekaixr@gmail.com</strong><button class="copy-email" id="copyEmail" type="button">COPIER L'ADRESSE <b>⧉</b></button></div><a class="contact-link contact-primary" href="mailto:contact.isekaixr@gmail.com?subject=Prise%20de%20contact%20%E2%80%94%20Iseka%C3%AF%20XR">ÉCRIRE UN MESSAGE <b>↗</b></a></div>
+            <div class="contact-console-foot"><span>BASED IN BRUSSELS, BELGIUM</span><span id="copyStatus" aria-live="polite">AWAITING TRANSMISSION <i>●</i></span></div>
+          </div>
+          <div class="contact-bottom"><p>Un premier échange pour comprendre votre projet.<br><em>Sans parcours compliqué. Juste une conversation.</em></p><button class="discover-button" data-back>RETOUR AU PORTAIL <b>↗</b></button></div>
+        </div>
+        <div class="content-bottom"><span>DESIGNED BY HUMAN <i>·</i> POWERED BY AI</span><span>USE ↑ ↓ TO NAVIGATE</span></div>
+      </main>
+    </div>
+  </section>
+  <div class="transition-flash" id="flash"></div>
+  <audio id="musicTrack" src="assets/emotionalism-no-drums.mp3" preload="auto" loop></audio>
+  <script src="js/main.js"></script>
+</body>
+</html>

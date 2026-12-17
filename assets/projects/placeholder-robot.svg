@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Capture à venir — Robotique connectée">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="72%">
+      <stop offset="0" stop-color="#0e3050"/>
+      <stop offset=".55" stop-color="#0a1329"/>
+      <stop offset="1" stop-color="#05070f"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#28e6ff" stroke-opacity=".1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <g fill="none" stroke="#28e6ff" stroke-opacity=".45" stroke-width="2">
+    <rect x="640" y="270" width="320" height="240" rx="26"/>
+    <rect x="690" y="330" width="90" height="34" rx="10"/>
+  </g>
+  <rect x="706" y="410" width="58" height="58" rx="10" fill="none" stroke="#8d5cff" stroke-opacity=".7" stroke-width="2"/>
+  <rect x="864" y="410" width="58" height="58" rx="10" fill="none" stroke="#8d5cff" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M700 570H900M760 510V570M840 510V570" fill="none" stroke="#28e6ff" stroke-opacity=".5" stroke-width="2"/>
+  <circle cx="520" cy="640" r="52" fill="none" stroke="#28e6ff" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="1080" cy="640" r="52" fill="none" stroke="#28e6ff" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M572 640H690M910 640H1028" fill="none" stroke="#28e6ff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="10 12"/>
+  <text x="800" y="846" text-anchor="middle" fill="#8aa0c4" font-family="Consolas, monospace" font-size="20" letter-spacing="5">SCREENSHOT À VENIR — REMPLACER CE FICHIER</text>
+</svg>

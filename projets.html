@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070914">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Isekaï XR — Archive de projets : captures, problèmes et solutions apportées.">
+  <title>Projets — Isekaï XR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600&text=%E7%95%B0%E4%B8%96%E7%95%8C%E3%83%AA%E3%82%A2%E3%83%AA%E3%83%86%E3%82%A3&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="projects-page">
+  <header class="projects-top">
+    <a class="mini-brand" href="index.html" aria-label="Isekai XReality — retour au portail">
+      <div class="mini-logo">
+        <span class="mini-jp" lang="ja">異世界<svg class="logo-x" viewBox="0 0 44 48" aria-hidden="true" focusable="false"><defs><linearGradient id="logoXGradMini" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#45f5c8"/><stop offset=".5" stop-color="#2cdbe6"/><stop offset="1" stop-color="#1aa9f5"/></linearGradient></defs><path d="M5 5C16 13 28 27 39 43C29 36 18 24 5 5Z" fill="url(#logoXGradMini)"/><path d="M38 5C29 14 17 28 5 44C15 36 27 24 38 5Z" fill="url(#logoXGradMini)"/></svg>リアリティ</span>
+        <span class="mini-en">Isekai XReality</span>
+      </div>
+      <small>Designed by Humans, Powered by AI</small>
+    </a>
+    <div class="projects-top-meta"><span>PROJECT ARCHIVE</span><i>·</i><span>EN ÉVOLUTION</span></div>
+    <a class="back-button" href="index.html">↶ PORTAIL</a>
+  </header>
+
+  <p class="file-warning" id="fileWarning" role="alert" hidden>
+    ⚠ Page ouverte en fichier local : YouTube affichera « Error 153 / player configuration error ».
+    Pour voir la vidéo, ouvre la page via un serveur local (double-clic sur <code>apercu-local.cmd</code>) ou en ligne sur GitHub Pages.
+  </p>
+
+  <main class="projects-main">
+    <section class="projects-hero">
+      <p class="eyebrow">PROJECT ARCHIVE <span class="eyebrow-line"></span></p>
+      <h1>Des idées mises<br><em>à l'épreuve du réel.</em></h1>
+      <p class="projects-lead">Chaque projet part d'un problème concret. Voici les terrains explorés par le studio : une capture, le problème de départ, et la solution apportée. L'archive s'enrichit au fil des projets.</p>
+      <div class="projects-legend"><span><b>01</b> PROBLÈME</span><span><b>02</b> SOLUTION APPORTÉE</span></div>
+    </section>
+
+    <!-- ============================================================
+         AJOUTER UN PROJET
+         1. Copier un bloc <article class="case-card"> ... </article>.
+         2. Changer le titre, les tags, le statut et l'index "CASE 0X".
+         3. Remplacer l'image ou la vidéo : déposer le média dans assets/projects/
+            puis mettre son nom dans src="..." (et un poster/alt descriptif).
+         4. Rédiger PROBLÈME et SOLUTION APPORTÉE (2-3 phrases chacun).
+         ============================================================ -->
+
+    <section class="case-list" aria-label="Projets">
+
+      <article class="case-card" id="xr-360">
+        <figure class="case-media">
+          <video autoplay muted loop playsinline preload="metadata" poster="assets/projects/jumeau-numerique-poster.jpg" aria-label="Animation — jumeau numérique filaire d'une machine industrielle">
+            <source src="assets/projects/jumeau-numerique.mp4" type="video/mp4">
+            <img src="assets/projects/jumeau-numerique-poster.jpg" alt="Jumeau numérique filaire d'une machine industrielle">
+          </video>
+          <span class="case-index">CASE 01</span>
+        </figure>
+        <div class="case-body">
+          <div class="case-head"><span class="case-tags">XR · VIDÉO 360°</span><span class="case-status">PROTOTYPE</span></div>
+          <h2>Environnements immersifs</h2>
+          <p class="case-lead">Explorer des expériences VR à partir de scènes filmées à 360°, avec une attention portée à la présence, au parcours et aux interactions.</p>
+          <div class="case-blocks">
+            <div class="case-block problem"><span>PROBLÈME</span><p>Comment faire vivre une scène réelle à distance avec assez de présence pour qu'elle se retienne — sans studio ni déplacement ?</p></div>
+            <div class="case-block solution"><span>SOLUTION APPORTÉE</span><p>Un lecteur 360° immersif : vidéo équirectangulaire, repères d'orientation et points d'intérêt pour guider le regard et l'attention.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card" id="agents-ia">
+        <figure class="case-media">
+          <video autoplay muted loop playsinline preload="metadata" poster="assets/projects/agents-ia-poster.jpg" aria-label="Animation — personne équipée d'un casque VR manipulant un flux de données lumineux">
+            <source src="assets/projects/agents-ia.mp4" type="video/mp4">
+            <img src="assets/projects/agents-ia-poster.jpg" alt="Personne équipée d'un casque VR manipulant un flux de données lumineux">
+          </video>
+          <span class="case-index">CASE 02</span>
+        </figure>
+        <div class="case-body">
+          <div class="case-head"><span class="case-tags">IA · AGENTS</span><span class="case-status">POC / EXPLORATION</span></div>
+          <h2>Agents IA interactifs</h2>
+          <p class="case-lead">Concevoir des personnages et assistants capables de comprendre une intention, de dialoguer et de réagir au contexte d'une expérience.</p>
+          <div class="case-blocks">
+            <div class="case-block problem"><span>PROBLÈME</span><p>Les assistants classiques répondent hors contexte : comment tenir un échange cohérent et utile à l'intérieur d'une expérience ?</p></div>
+            <div class="case-block solution"><span>SOLUTION APPORTÉE</span><p>Des agents IA interactifs : base de connaissances ciblée, garde-fous de dialogue et orchestration pour adapter les réponses au fil de la conversation.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card" id="robotique">
+        <figure class="case-media">
+          <iframe src="https://www.youtube.com/embed/W1x-1V8Icac" title="Robotique connectée — 15DOF Robot Dog DOGZILLA Lite (Yahboom Technology)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <span class="case-index">CASE 03</span>
+        </figure>
+        <div class="case-body">
+          <div class="case-head"><span class="case-tags">ROBOTIQUE · EMBARQUÉ</span><span class="case-status">LAB / EXPLORATION</span></div>
+          <h2>Robotique connectée</h2>
+          <p class="case-lead">Explorer le contrôle de systèmes physiques, les échanges entre logiciel et matériel et les possibilités de l'intelligence embarquée.</p>
+          <div class="case-blocks">
+            <div class="case-block problem"><span>PROBLÈME</span><p>Matériel et logiciel parlent rarement le même langage : comment relier une interface à un système physique sans tout réécrire ?</p></div>
+            <div class="case-block solution"><span>SOLUTION APPORTÉE</span><p>Une chaîne de contrôle simple : passerelle logicielle vers le matériel, remontée des capteurs et scénarios d'interaction testés en conditions réelles.</p></div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="projects-cta">
+      <p>Un défi à faire émerger ? Parlons-en.</p>
+      <a class="discover-button" href="mailto:contact.isekaixr@gmail.com?subject=Projet%20%E2%80%94%20Iseka%C3%AF%20XR">NOUS ÉCRIRE <b>↗</b></a>
+    </section>
+
+    <footer class="projects-foot">
+      <span>© ISEKAÏ XR <i>·</i> PROJECT ARCHIVE</span>
+      <span>Site réalisé via <a href="https://opencode.ai" target="_blank" rel="noopener">OpenCode</a> &amp; <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a></span>
+    </footer>
+  </main>
+  <script>
+    if (location.protocol === 'file:') document.getElementById('fileWarning').hidden = false;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.case-media video').forEach(video => { video.removeAttribute('autoplay'); video.pause(); });
+    }
+  </script>
+</body>
+</html>
