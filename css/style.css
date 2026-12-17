@@ -354,9 +354,6 @@ a.back-button{display:inline-block;text-decoration:none}
 @media(max-width:900px){.case-card{grid-template-columns:1fr}.case-card:nth-child(even) .case-media{order:0}.case-media{min-height:220px}.case-blocks{padding-top:20px}}
 @media(max-width:560px){.projects-top-meta{display:none}.projects-main{padding-top:42px}.projects-cta{padding:20px 18px}}
 .yt-embed,.case-media:has(iframe) .case-index{left:auto;right:16px}
-.file-warning{position:relative;z-index:2;margin:14px auto 0;width:min(1100px,92vw);padding:12px 16px;border:1px solid rgba(255,196,84,.55);border-radius:4px;background:rgba(60,42,8,.55);color:#ffe2a8;font:600 14px 'Rajdhani',sans-serif;letter-spacing:.03em;line-height:1.35}
-.file-warning code{font-family:Consolas,monospace;color:#fff;background:rgba(255,255,255,.08);padding:1px 5px;border-radius:2px}
-@media (max-width:680px){.file-warning{font-size:13px;padding:10px 12px}}
 .world-proof{display:flex;flex-direction:column;gap:5px;margin-top:16px;padding:11px 11px 10px;border:1px solid rgba(66,213,255,.32);border-left:2px solid var(--cyan);background:linear-gradient(100deg,rgba(23,74,104,.46),rgba(8,13,29,.38));text-decoration:none;color:inherit;transition:border-color .2s,background .2s}
 .world-proof:hover,.world-proof:focus-visible{border-color:rgba(66,213,255,.85);background:linear-gradient(100deg,rgba(28,92,128,.6),rgba(8,13,29,.5));outline:none}
 .proof-kicker{display:flex;align-items:center;gap:6px;font:7px 'Orbitron',sans-serif;letter-spacing:.14em;color:var(--cyan)}
@@ -377,8 +374,6 @@ a.back-button{display:inline-block;text-decoration:none}
 .xp-back:hover,.xp-back:focus-visible{background:rgba(37,172,226,.2);box-shadow:0 0 18px rgba(37,172,226,.15);outline:none}
 .xp-case .case-card{box-shadow:0 12px 40px rgba(1,4,14,.35)}
 .xp-case .case-media{min-height:320px}
-.xp-yt-note{margin:10px 0 0;padding:9px 11px;border:1px solid rgba(255,196,84,.5);border-radius:4px;background:rgba(60,42,8,.45);color:#ffe2a8;font-size:12px;line-height:1.4}
-.xp-yt-note code{font-family:Consolas,monospace;background:rgba(255,255,255,.08);padding:1px 4px;border-radius:2px;color:#fff}
 @media(max-width:900px){.xp-case .case-media{min-height:220px}}
 @media(min-width:801px){
   .world-card{display:flex;flex-direction:column}

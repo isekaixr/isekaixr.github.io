@@ -27,11 +27,6 @@
     <a class="back-button" href="index.html">↶ PORTAIL</a>
   </header>
 
-  <p class="file-warning" id="fileWarning" role="alert" hidden>
-    ⚠ Page ouverte en fichier local : YouTube affichera « Error 153 / player configuration error ».
-    Pour voir la vidéo, ouvre la page via un serveur local (double-clic sur <code>apercu-local.cmd</code>) ou en ligne sur GitHub Pages.
-  </p>
-
   <main class="projects-main">
     <section class="projects-hero">
       <p class="eyebrow">PROJECT ARCHIVE <span class="eyebrow-line"></span></p>
@@ -118,7 +113,6 @@
     </footer>
   </main>
   <script>
-    if (location.protocol === 'file:') document.getElementById('fileWarning').hidden = false;
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.querySelectorAll('.case-media video').forEach(video => { video.removeAttribute('autoplay'); video.pause(); });
     }

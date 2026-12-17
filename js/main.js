@@ -214,5 +214,4 @@ document.querySelectorAll('#panel-expertises [data-case]').forEach(link=>{
   link.addEventListener('click',event=>{event.preventDefault();openExpertiseCase(link.dataset.case,link);});
 });
 document.querySelectorAll('#panel-expertises [data-xp-back]').forEach(button=>button.addEventListener('click',closeExpertiseCase));
-if(location.protocol==='file:')document.querySelectorAll('.xp-yt-note').forEach(note=>{note.hidden=false;});
 if(reduceMotion())document.querySelectorAll('.case-media video').forEach(video=>{video.removeAttribute('autoplay');video.pause();});
