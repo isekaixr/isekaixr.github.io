@@ -67,7 +67,7 @@ body.entering .invitation,body.entering .brand,body.entering .topline,body.enter
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 
 /* Game-inspired navigation interface */
-.inside{padding:0 6vw 35px;min-height:100svh;background:radial-gradient(ellipse at 75% 48%,rgba(53,54,139,.24),transparent 42%),linear-gradient(125deg,#080b18,#090d1d 60%,#0b1021)}
+.inside{padding:0 6vw 35px;min-height:100svh;background:radial-gradient(ellipse at 75% 48%,rgba(53,54,139,.22),transparent 42%),linear-gradient(125deg,rgba(8,11,24,.68),rgba(9,13,29,.6) 60%,rgba(11,16,33,.72))}
 .game-header{height:82px;border-bottom:1px solid rgba(95,137,191,.2);display:flex;align-items:center;justify-content:space-between;gap:20px}
 .mini-brand{font:600 17px 'Orbitron',sans-serif;letter-spacing:.13em}.mini-brand b{color:var(--cyan)}.mini-brand small{display:block;font:8px 'Orbitron',sans-serif;color:#7786a8;letter-spacing:.2em;margin-top:5px}
 .system-state{font:9px 'Orbitron',sans-serif;letter-spacing:.14em;color:#8b9bb9}.system-state span{display:inline-block;width:6px;height:6px;border-radius:50%;background:#48f2b2;box-shadow:0 0 9px #48f2b2;margin-right:8px}.system-state i{color:var(--violet);font-style:normal;padding:0 7px}

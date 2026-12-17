@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="projects-page">
+  <canvas id="particles" aria-hidden="true"></canvas>
   <header class="projects-top">
     <a class="mini-brand" href="index.html" aria-label="Isekai XReality — retour au portail">
       <div class="mini-logo">
@@ -112,6 +113,7 @@
       <span>Site réalisé via <a href="https://opencode.ai" target="_blank" rel="noopener">OpenCode</a> &amp; <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a></span>
     </footer>
   </main>
+  <script src="js/particles.js"></script>
   <script>
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.querySelectorAll('.case-media video').forEach(video => { video.removeAttribute('autoplay'); video.pause(); });
